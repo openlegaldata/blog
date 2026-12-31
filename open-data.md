@@ -105,8 +105,9 @@ instead.
 ### Datasets {#datasets}
 
 We publish regular snapshots of the database on
-[Hugging Face]({{ site.links.huggingface }}). Each dataset is versioned per
-dump and has random 1k and 10k samples for quick experiments.
+[Hugging Face]({{ site.links.huggingface }}). Each dataset holds the
+latest dump. Laws and the citation graph also have random 1k and 10k samples
+for quick experiments.
 
 | Dataset | Content | Size |
 |---------|---------|------|
@@ -117,14 +118,15 @@ dump and has random 1k and 10k samples for quick experiments.
 ```python
 from datasets import load_dataset
 
-cases = load_dataset(
-    "openlegaldata/court-decisions-germany",
-    name="dump-20260520-1k",  # see the dataset card for the latest dump
+laws = load_dataset(
+    "openlegaldata/laws-germany",
+    name="dump-20261231-1k",  # see the dataset card for the latest dump
     split="train",
 )
 ```
 
-The dataset cards list the available dumps; the release posts on our
+Access needs a free Hugging Face account (accept the conditions on the
+dataset page once). The dataset cards name the current dump; the release posts on our
 [blog]({{ '/blog/' | relative_url }}) have statistics per dump. To process the raw data yourself, use the
 [oldp-toolkit](https://github.com/openlegaldata/oldp-toolkit).
 

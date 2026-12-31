@@ -6,6 +6,10 @@ author: Malte
 language: en
 ---
 
+> **Update, December 2026:** this dump has been replaced by the
+> [December 2026 release]({% post_url 2026-12-31-december-2026-dataset-available %}).
+> The `dump-20260520` configs below are no longer on the Hub.
+
 We just published a fresh snapshot of the [Open Legal Data](https://de.openlegaldata.io)
 corpus to the Hugging Face Hub. The 2026-05-20 dump covers every
 available record in the platform: **423,941 German court
